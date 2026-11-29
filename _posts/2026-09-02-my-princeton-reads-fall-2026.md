@@ -257,10 +257,13 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Comparative Literature <!-- 3 -->
+### Comparative Literature <!-- 4 -->
 
 **Marx in the 21st Century** `FRS 167`
 - 📄 *The Communist Manifesto* by Marx & Engels
+
+**Intro. to Comparative Literature** `COM 300`
+- 𒀭 *Epic of Gilgamesh* ([my highlights](https://www.goodreads.com/notes/59467960-gilgamesh/185327722-daniel-dantas)) 
 
 **The Modern Period** `COM 318 / ECS 319 / LAS 308`
 - 📕 *A Room of One's Own* by Virginia Woolf ([my highlights](https://www.goodreads.com/notes/19478792-a-room-of-one-s-own/185327722-daniel-dantas))
