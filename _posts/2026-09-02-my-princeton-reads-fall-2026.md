@@ -134,6 +134,24 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### Humanistic Studies <!-- 6 -->
+
+**Western Culture I: Literature & the Arts** `HUM 216`
+- 📕 *The Consolation of Philosophy* by Boethius
+- 📜 *Apology* by Plato
+- 📜 *The Odyssey* by Homer
+
+**East Asian Humanities I: The Classical Foundations** `HUM/EAS/COM 233`
+- 📜 *Analects* by Confucius ([my highlights](https://www.goodreads.com/notes/22241546-the-analects-of-confucius/185327722-daniel-dantas))
+
+**Middle Eastern Humanities I: From Antiquity to Islam** `HUM/NES 247`
+- 𒀭 *Epic of Gilgamesh* ([my highlights](https://www.goodreads.com/notes/59467960-gilgamesh/185327722-daniel-dantas)) 
+
+**Between Selves: Living Letters from Antiquity to the Present** `HUM 416 / CLA 415 / ENG 410`
+- 📕 *The Fire Next Time* by James Baldwin ([my highlights](https://www.goodreads.com/notes/19073499-the-fire-next-time/185327722-daniel-dantas))
+
+---
+
 ### History <!-- 6 -->
 
 **The Byzantine Empire** `HIS/MED 205 / HUM 204 / HLS 209`
@@ -185,21 +203,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Art, Apartheid & South Africa** `AAS/AFS 411 / ART 471`
 - 📕 *Disgrace* by J. M. Coetzee
-
----
-
-### Humanistic Studies <!-- 5 -->
-
-**Western Culture I: Literature & the Arts** `HUM 216`
-- 📕 *The Consolation of Philosophy* by Boethius
-- 📜 *Apology* by Plato
-- 📜 *The Odyssey* by Homer
-
-**East Asian Humanities I: The Classical Foundations** `HUM/EAS/COM 233`
-- 📜 *Analects* by Confucius ([my highlights](https://www.goodreads.com/notes/22241546-the-analects-of-confucius/185327722-daniel-dantas))
-
-**Between Selves: Living Letters from Antiquity to the Present** `HUM 416 / CLA 415 / ENG 410`
-- 📕 *The Fire Next Time* by James Baldwin ([my highlights](https://www.goodreads.com/notes/19073499-the-fire-next-time/185327722-daniel-dantas))
 
 ---
 
