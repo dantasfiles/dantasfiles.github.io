@@ -9,10 +9,14 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### English <!-- 7 -->
+### English <!-- 10 -->
 
 **What We Fear & How Fear Is Shaped in Art, Literature & Culture** `FRS 150` <!-- sp27 -->
 - 📕 *Station Eleven* by Emily St. John Mandel 
+
+**Techno-Orientalism** `ENG 290 / ASA 290` <!-- sp27 -->
+- 📕 *Klara & the Sun* by Kazuo Ishiguro <!-- 2021 -->
+- 📕 *On Such a Full Sea* by Chang-rae Lee ([my highlights](https://www.goodreads.com/notes/20403979-on-such-a-full-sea/185327722-daniel-dantas)) <!-- 2014 -->
 
 **Children's Literature** `ENG 304` <!-- sp27 -->
 - 📕 *Feed* by M.T. Anderson ([my highlights](https://www.goodreads.com/notes/8757346-feed/185327722-daniel-dantas)) <!-- 2002 -->
@@ -25,6 +29,9 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Forms of Literature: From Page to Screen: Film Adaptation** `ENG 402` <!-- sp27 -->
 - 📕 *Heart of Darkness* by Joseph Conrad ([my highlights](https://www.goodreads.com/notes/19943690-heart-of-darkness/185327722-daniel-dantas)) <!-- 1899 -->
+
+**Literary & Cultural Theory: Media Theory, Moving Image** `ENG/MOD/CDH 571` <!-- sp27 -->
+- 📕 *Dark Matters: On the Surveillance of Blackness* by Simone Browne <!-- 2015 -->
 
 ---
 
@@ -70,20 +77,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Engineering <!-- 4 -->
-
-**Creating Value: Intro. to Entrepreneurship** `EGR/ENT 201` <!-- sp27 -->
-- 📕 *The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses* by Eric Ries <!-- 2011 -->
-- 📕 *Mindset: The New Psychology of Success* by Carol S. Dweck ([my highlights](https://www.goodreads.com/notes/5494321-mindset/185327722-daniel-dantas)) <!-- 2006 -->
-
-**Techno-Orientalism** `ENG 290 / AMS 402` <!-- sp27 -->
-- 📕 *Klara & the Sun* by Kazuo Ishiguro <!-- 2021 -->
-
-**Literary & Cultural Theory: Media Theory, Moving Image** `ENG/MOD/CDH 571` <!-- sp27 -->
-- 📕 *Dark Matters: On the Surveillance of Blackness* by Simone Browne <!-- 2015 -->
-
----
-
 ### Classics <!-- 3 -->
 
 **What is a Classic?** `CLA/TRA 203 / COM 217 / HLS 201` <!-- sp27 -->
@@ -92,6 +85,14 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Life & Death in the Roman World** `CLA 245 / HUM 244` <!-- sp27 -->
 - 📕 *SPQR: A History of Ancient Rome* by Mary Beard ([my highlights](https://www.goodreads.com/notes/25806629-spqr/185327722-daniel-dantas)) <!-- 2015 -->
+
+---
+
+### Engineering <!-- 2 -->
+
+**Creating Value: Intro. to Entrepreneurship** `EGR/ENT 201` <!-- sp27 -->
+- 📕 *The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses* by Eric Ries <!-- 2011 -->
+- 📕 *Mindset: The New Psychology of Success* by Carol S. Dweck ([my highlights](https://www.goodreads.com/notes/5494321-mindset/185327722-daniel-dantas)) <!-- 2006 -->
 
 ---
 
