@@ -137,6 +137,14 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### French & Italian <!-- 2 -->
+
+**Beyond Planet of the Apes: The Animal in French Science Fiction** `FRE 337`
+- 📕 *Planet of the Apes* by Pierre Boulle ([my highlights](https://www.goodreads.com/notes/11607290-planet-of-the-apes/185327722-daniel-dantas)) <!-- 1963 -->
+- 📕 *20,000 Leagues Under the Sea* by Jules Verne ([my highlights](https://www.goodreads.com/notes/6388337-twenty-thousand-leagues-under-the-sea/185327722-daniel-dantas)) <!-- 1870 -->
+
+---
+
 ### Psychology <!-- 1 -->
 
 **School Design 101** `FRS 194` <!-- sp27 -->
@@ -163,10 +171,4 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **Adv. German** `GER 107` <!-- sp27 -->
 - 📕 *All Quiet on the Western Front* by Erich Maria Remarque ([my highlights](https://www.goodreads.com/notes/63343829-all-quiet-on-the-western-front/185327722-daniel-dantas))
 
----
-
-### French & Italian <!-- 1 -->
-
-**Beyond Planet of the Apes: The Animal in French Science Fiction** `FRE 337`
-- 📕 *Planet of the Apes* by Pierre Boulle ([my highlights](https://www.goodreads.com/notes/11607290-planet-of-the-apes/185327722-daniel-dantas)) <!-- 1963 -->
 
