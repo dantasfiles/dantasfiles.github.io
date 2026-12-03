@@ -88,6 +88,19 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### African American Studies <!-- 3 -->
+
+**Race, Animality & the Environment in Afro-Futurist Literature** `AAS 213 / ENG 223`
+- 📕 *Dawn* by Octavia E. Butler <!-- 1987 -->
+
+**Black Mirror: Race, Technology & Justice** `AAS/EGR/CDH 339` <!-- sp27 -->
+- 📕 *Algorithms of Oppression: How Search Engines Reinforce Racism* by Safiya Umoja Noble <!-- 2018 -->
+
+**African American Intellectual Tradition** `AAS 500` <!-- sp27 -->
+- 📕 *The Wretched of the Earth* by Frantz Fanon <!-- 1961 -->
+
+---
+
 ### Engineering <!-- 2 -->
 
 **Creating Value: Intro. to Entrepreneurship** `EGR/ENT 201` <!-- sp27 -->
@@ -101,16 +114,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **The Confidence Game: Self-Invention & Imposture in America** `FRS 118` <!-- sp27 -->
 - 📕 *The Great Gatsby* by F. Scott Fitzgerald ([my highlights](https://www.goodreads.com/notes/73662330-the-great-gatsby-mint-editions/185327722-daniel-dantas))
 - 📕 *The Autobiography of Benjamin Franklin* ([my highlights](https://www.goodreads.com/notes/35666660-the-autobiography-of-benjamin-franklin/185327722-daniel-dantas))
-
----
-
-### African American Studies <!-- 2 -->
-
-**Black Mirror: Race, Technology & Justice** `AAS/EGR/CDH 339` <!-- sp27 -->
-- 📕 *Algorithms of Oppression: How Search Engines Reinforce Racism* by Safiya Umoja Noble <!-- 2018 -->
-
-**African American Intellectual Tradition** `AAS 500` <!-- sp27 -->
-- 📕 *The Wretched of the Earth* by Frantz Fanon <!-- 1961 -->
 
 ---
 
