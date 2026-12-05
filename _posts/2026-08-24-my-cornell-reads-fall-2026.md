@@ -345,6 +345,14 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### Feminist, Gender & Sexuality Studies <!-- 2 -->
+
+**Feminist Fabulations & Queer Alter-Worlds** `FGSS 1100-102`
+- 📕 *The Deep* by Solomon et al. ([my highlights](https://www.goodreads.com/notes/43438782-the-deep/185327722-daniel-dantas)) <!-- 2019 -->
+- 📕 *The Left Hand of Darkness* by Ursula K. Le Guin ([my highlights](https://www.goodreads.com/notes/61174919-the-left-hand-of-darkness/185327722-daniel-dantas)) <!-- 1969 -->
+
+---
+
 ### Jewish Studies <!-- 1 -->
 
 **Jews on Film: Visible & Invisible** `JWST 1987` 
@@ -363,13 +371,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Social Problems in the U.S.** `PUBPOL 2250`
 - 📚 *Julián Is a Mermaid* • *Ada Twist, Scientist* <!-- 2016 --> • *Red: A Crayon's Story* <!-- 2015 -->
-
----
-
-### Feminist, Gender & Sexuality Studies <!-- 1 -->
-
-**Feminist Fabulations & Queer Alter-Worlds** `FGSS 1100`
-- 📕 *The Deep* by Solomon et al. ([my highlights](https://www.goodreads.com/notes/43438782-the-deep/185327722-daniel-dantas))
 
 
 
