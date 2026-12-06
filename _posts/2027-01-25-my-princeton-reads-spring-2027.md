@@ -190,7 +190,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 ### Slavic Languages & Literatures <!-- 1 -->
 
 **Soviet Culture, Above & Below Ground** `SLA/RES 221`
-- 📕 *Heart of a Dog* by Mikhail Bulgakov (my highlights) <!-- 1925 -->
+- 📕 *Heart of a Dog* by Mikhail Bulgakov ([my highlights](https://www.goodreads.com/notes/29915482-heart-of-a-dog/185327722-daniel-dantas)) <!-- 1925 -->
 
 
 
