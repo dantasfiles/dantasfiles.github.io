@@ -178,4 +178,13 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **Adv. German** `GER 107` <!-- sp27 -->
 - 📕 *All Quiet on the Western Front* by Erich Maria Remarque ([my highlights](https://www.goodreads.com/notes/63343829-all-quiet-on-the-western-front/185327722-daniel-dantas))
 
+---
+
+### Gender Studies <!-- 1 -->
+
+**Feminist Genres** `GSS 217 / ENG 211`
+- 📕 *A Room of One's Own* by Virginia Woolf ([my highlights](https://www.goodreads.com/notes/19478792-a-room-of-one-s-own/185327722-daniel-dantas))
+
+
+
 
