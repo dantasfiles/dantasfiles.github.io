@@ -101,6 +101,17 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### Arts <!-- 3 -->
+
+**Curiosity** `WRI 153` <!-- sp27 -->
+- 📕 *Curious George* by H.A. Rey <!-- 1941 -->
+- 📕 *Alice's Adventures in Wonderland* & *Through the Looking-Glass* by Lewis Carroll ([my highlights](https://www.goodreads.com/notes/24610642-alice-s-adventures-in-wonderland-and-through-the-looking-glass/185327722-daniel-dantas)) <!-- 1871 -->
+
+**I Don't Get It: Literature of the Inexplicable** `FRS 156`
+- 📕 *The Crying of Lot 49* by Thomas Pynchon ([my highlights](https://www.goodreads.com/notes/11062401-the-crying-of-lot-49/185327722-daniel-dantas)) <!-- 1966 -->
+
+---
+
 ### Engineering <!-- 2 -->
 
 **Creating Value: Intro. to Entrepreneurship** `EGR/ENT 201` <!-- sp27 -->
@@ -114,14 +125,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **The Confidence Game: Self-Invention & Imposture in America** `FRS 118` <!-- sp27 -->
 - 📕 *The Great Gatsby* by F. Scott Fitzgerald ([my highlights](https://www.goodreads.com/notes/73662330-the-great-gatsby-mint-editions/185327722-daniel-dantas))
 - 📕 *The Autobiography of Benjamin Franklin* ([my highlights](https://www.goodreads.com/notes/35666660-the-autobiography-of-benjamin-franklin/185327722-daniel-dantas))
-
----
-
-### Arts <!-- 2 -->
-
-**Curiosity** `WRI 153` <!-- sp27 -->
-- 📕 *Curious George* by H.A. Rey <!-- 1941 -->
-- 📕 *Alice's Adventures in Wonderland* & *Through the Looking-Glass* by Lewis Carroll ([my highlights](https://www.goodreads.com/notes/24610642-alice-s-adventures-in-wonderland-and-through-the-looking-glass/185327722-daniel-dantas)) <!-- 1871 -->
 
 ---
 
