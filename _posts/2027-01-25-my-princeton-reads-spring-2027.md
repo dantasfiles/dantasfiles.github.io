@@ -185,6 +185,15 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **Feminist Genres** `GSS 217 / ENG 211`
 - 📕 *A Room of One's Own* by Virginia Woolf ([my highlights](https://www.goodreads.com/notes/19478792-a-room-of-one-s-own/185327722-daniel-dantas))
 
+---
+
+### Slavic Languages & Literatures <!-- 1 -->
+
+**Soviet Culture, Above & Below Ground** `SLA/RES 221`
+- 📕 *Heart of a Dog* by Mikhail Bulgakov (my highlights) <!-- 1925 -->
+
+
+
 
 
 
