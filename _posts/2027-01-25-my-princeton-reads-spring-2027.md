@@ -71,7 +71,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Intro. to Machine Learning** `COS 324` <!-- sp27 -->
 - 📕 *[Mathematics for Machine Learning](https://mml-book.github.io/)* by Deisenroth et al.
-- 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* by 3Blue1Brown <!-- 2021-05-07 -->
+- 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* <!-- 2021-05-07 --> • *[Partial derivatives & the gradient](https://www.youtube.com/playlist?list=PLPq1CNUwtPYezeR0rgqPlnd_9ScZZgZey)* <!-- 2019-10-13 -->
 
 **Adv. Programming Techniques** `COS 333` <!-- sp27 -->
 - 📕 *The Practice of Programming* by Kernighan & Pike
