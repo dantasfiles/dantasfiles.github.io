@@ -35,6 +35,24 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### Computer Science <!-- 6 -->
+
+**Intro. to Programming Systems** `COS 217` <!-- sp27 -->
+- 📕 *The Practice of Programming* by Kernighan & Pike <!-- 9780201615869 -->
+
+**Algorithms & Data Structures** `COS 226` <!-- sp27 -->
+- 📕 *[Algorithms](https://algs4.cs.princeton.edu/home/)* by Sedgewick & Wayne
+
+**Intro. to Machine Learning** `COS 324` <!-- sp27 -->
+- 📕 *[Mathematics for Machine Learning](https://mml-book.github.io/)* by Deisenroth et al.
+- 🔗 *[Primer on relevant mathematical notation & concepts](https://www.ruthfong.com/files/fong20_thesis_appendix_a_math.pdf)* by Ruth Fong <!-- 2020 -->
+- 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* <!-- 2021-05-07 --> • *[Partial derivatives & the gradient](https://www.youtube.com/playlist?list=PLPq1CNUwtPYezeR0rgqPlnd_9ScZZgZey)* <!-- 2019-10-13 -->
+
+**Adv. Programming Techniques** `COS 333` <!-- sp27 -->
+- 📕 *The Practice of Programming* by Kernighan & Pike
+
+---
+
 ### Humanistic Studies <!-- 5 -->
 
 **Western Culture II: Literature & the Arts** `HUM 216 / 218` <!-- sp27 / fa26 -->
@@ -58,23 +76,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **Human Rights** `POL 380 / SPI 319` <!-- sp27 -->
 - 📕 *Judgment at Tokyo: World War II on Trial & the Making of Modern Asia* by Gary J. Bass ([my highlights](https://www.goodreads.com/notes/75596597-judgment-at-tokyo/185327722-daniel-dantas)) <!-- 2023 -->
 - 📕 *Night* by Elie Wiesel ([my highlights](https://www.goodreads.com/notes/13458984-night/185327722-daniel-dantas)) <!-- 1956 -->
-
----
-
-### Computer Science <!-- 5 -->
-
-**Intro. to Programming Systems** `COS 217` <!-- sp27 -->
-- 📕 *The Practice of Programming* by Kernighan & Pike <!-- 9780201615869 -->
-
-**Algorithms & Data Structures** `COS 226` <!-- sp27 -->
-- 📕 *[Algorithms](https://algs4.cs.princeton.edu/home/)* by Sedgewick & Wayne
-
-**Intro. to Machine Learning** `COS 324` <!-- sp27 -->
-- 📕 *[Mathematics for Machine Learning](https://mml-book.github.io/)* by Deisenroth et al.
-- 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* <!-- 2021-05-07 --> • *[Partial derivatives & the gradient](https://www.youtube.com/playlist?list=PLPq1CNUwtPYezeR0rgqPlnd_9ScZZgZey)* <!-- 2019-10-13 -->
-
-**Adv. Programming Techniques** `COS 333` <!-- sp27 -->
-- 📕 *The Practice of Programming* by Kernighan & Pike
 
 ---
 
