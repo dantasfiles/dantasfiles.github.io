@@ -45,7 +45,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Intro. to Machine Learning** `COS 324` <!-- sp27 -->
 - 📕 *[Mathematics for Machine Learning](https://mml-book.github.io/)* by Deisenroth et al.
-- 🔗 *[Relevant mathematical notation & concepts](https://www.ruthfong.com/files/fong20_thesis_appendix_a_math.pdf)* by Ruth Fong <!-- 2020 -->
+- 🔗 *[Relevant mathematical notation & concepts](https://www.ruthfong.com/files/fong20_thesis_appendix_a_math.pdf)* <!-- 2020 --> • *[Partial derivative and gradient](https://www.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivative-and-gradient-articles/a/introduction-to-partial-derivatives)*
 - 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* <!-- 2021-05-07 --> • *[Partial derivatives & the gradient](https://www.youtube.com/playlist?list=PLPq1CNUwtPYezeR0rgqPlnd_9ScZZgZey)* <!-- 2019-10-13 -->
 
 **Adv. Programming Techniques** `COS 333` <!-- sp27 -->
