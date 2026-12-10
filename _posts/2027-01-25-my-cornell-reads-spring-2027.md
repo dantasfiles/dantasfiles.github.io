@@ -7,3 +7,9 @@ hidden: true
 
 I use this page to track [books and papers I've read](https://www.goodreads.com/user/show/185327722-daniel-dantas) that are used in Cornell classes.<br>I compiled publicly available information from the [campus bookstore](https://cornellstore.com/), [library reserves](https://www.library.cornell.edu/study/course-reserves/), and course webpages
 
+---
+
+### Electrical Engineering <!-- 1 -->
+
+**Machine Learning Hardware & Systems** `ECE 5545 / CS 5775`
+- 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
