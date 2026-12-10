@@ -9,7 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### English <!-- 10 -->
+### English <!-- 11 -->
 
 **What We Fear & How Fear Is Shaped in Art, Literature & Culture** `FRS 150` <!-- sp27 -->
 - 📕 *Station Eleven* by Emily St. John Mandel 
@@ -29,6 +29,9 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Forms of Literature: From Page to Screen: Film Adaptation** `ENG 402` <!-- sp27 -->
 - 📕 *Heart of Darkness* by Joseph Conrad ([my highlights](https://www.goodreads.com/notes/19943690-heart-of-darkness/185327722-daniel-dantas)) <!-- 1899 -->
+
+**Forms of Literature: Reading the World Bank** `ENG 403 / AFS 402 / COM 470`
+- 📕 *The Wretched of the Earth* by Frantz Fanon <!-- 1961 -->
 
 **Literary & Cultural Theory: Media Theory, Moving Image** `ENG/MOD/CDH 571` <!-- sp27 -->
 - 📕 *Dark Matters: On the Surveillance of Blackness* by Simone Browne <!-- 2015 -->
