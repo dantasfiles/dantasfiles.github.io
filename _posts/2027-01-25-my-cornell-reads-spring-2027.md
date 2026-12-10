@@ -9,7 +9,8 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Electrical Engineering <!-- 1 -->
+### Electrical Engineering <!-- 2 -->
 
 **Machine Learning Hardware & Systems** `ECE 5545 / CS 5775`
+- 📄 *[Attention Is All You Need](https://arxiv.org/abs/1706.03762)* by Vaswani et al. <!-- 2017-06-12 -->
 - 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
