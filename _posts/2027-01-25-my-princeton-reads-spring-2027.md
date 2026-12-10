@@ -54,7 +54,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **Adv. Programming Techniques** `COS 333`
 - 📕 *The Practice of Programming* by Kernighan & Pike
 
-**AI Safety & Alignment** `COS 460`
+**[AI Safety & Alignment](https://www.ehazan.com/cos460/spring2027/)** `COS 460`
 - 📕 *Human Compatible: Artificial Intelligence & the Problem of Control* by Stuart Russell <!-- 2019 -->
 - 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
 
