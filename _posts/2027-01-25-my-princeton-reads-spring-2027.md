@@ -38,7 +38,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Computer Science <!-- 9 -->
+### Computer Science <!-- 10 -->
 
 **Intro. to Programming Systems** `COS 217`
 - 📕 *The Practice of Programming* by Kernighan & Pike <!-- 9780201615869 -->
@@ -58,6 +58,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📕 *Human Compatible: AI & the Problem of Control* by Stuart Russell <!-- 2019 -->
 - 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
 - 📄 *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
+- 🔗 *[What does AI alignment mean?](https://www.ehazan.com/cos460/spring2027/alignment-comics.pdf)* by Qu & Hazan
 
 ---
 
