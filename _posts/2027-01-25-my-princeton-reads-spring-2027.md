@@ -57,7 +57,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **[AI Safety & Alignment](https://www.ehazan.com/cos460/spring2027/)** `COS 460`
 - 📕 *Human Compatible: AI & the Problem of Control* by Stuart Russell <!-- 2019 -->
 - 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
-- *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
+- 📄 *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
 
 ---
 
