@@ -59,7 +59,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
 - 📄 *[The Off-Switch Game](https://arxiv.org/abs/1611.08219)* by Hadfield-Menell et al. <!-- 2017-06-17 -->
 - 📄 *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
-- 🔗 *[What does AI alignment mean?](https://www.ehazan.com/cos460/spring2027/alignment-comics.pdf)* by Qu & Hazan
+- 🔗 *[Statistical orthogonality thesis](https://www.minregret.com/2026/06/27/orthogonality.html)* <!-- 2026-06-27 --> • *[AI alignment](https://www.ehazan.com/cos460/spring2027/alignment-comics.pdf)*
 
 ---
 
