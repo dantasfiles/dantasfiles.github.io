@@ -9,7 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Electrical & Computer Engineering <!-- 6 -->
+### Electrical & Computer Engineering <!-- 7 -->
 
 **[Machine Learning Hardware & Systems](https://abdelfattah-class.github.io/ece5545/)** `ECE 5545 / CS 5775`
 - 📄 *[TinyML: Current Progress, Research Challenges & Future Roadmap](https://ieeexplore.ieee.org/document/9586232)* by Shafique et al. <!-- 2021-12-09 -->
