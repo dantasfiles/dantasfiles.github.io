@@ -9,6 +9,32 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
+### Computer Science <!-- 12 -->
+
+**Intro. to Programming Systems** `COS 217`
+- 📕 *The Practice of Programming* by Kernighan & Pike <!-- 9780201615869 -->
+
+**Algorithms & Data Structures** `COS 226`
+- 📕 *[Algorithms](https://algs4.cs.princeton.edu/home/)* by Sedgewick & Wayne
+
+**Intro. to Machine Learning** `COS 324`
+- 📕 *[Mathematics for Machine Learning](https://mml-book.github.io/)* by Deisenroth et al.
+- 🔗 *[Python Numpy](https://cs231n.github.io/python-numpy-tutorial/)* <!-- 2026 --> • *[Relevant mathematical notation & concepts](https://www.ruthfong.com/files/fong20_thesis_appendix_a_math.pdf)* <!-- 2020 --> • *[Singular value decomposition](https://datajobs.com/data-science-repo/SVD-Tutorial-%5BKirk-Baker%5D.pdf)* <!-- 2013 --> • *[Partial derivative & gradient](https://www.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivative-and-gradient-articles/a/introduction-to-partial-derivatives)*
+- 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* <!-- 2021-05-07 --> • *[Partial derivatives & the gradient](https://www.youtube.com/playlist?list=PLPq1CNUwtPYezeR0rgqPlnd_9ScZZgZey)* <!-- 2019-10-13 -->
+
+**Adv. Programming Techniques** `COS 333`
+- 📕 *The Practice of Programming* by Kernighan & Pike
+
+**[AI Safety & Alignment](https://www.ehazan.com/cos460/spring2027/)** `COS 460`
+- 📕 *Human Compatible: AI & the Problem of Control* by Stuart Russell <!-- 2019 -->
+- 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
+- 📄 *[Deep Reinforcement Learning from Human Preferences](https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html)* by Christiano et al. <!-- 2017-12-07 -->
+- 📄 *[The Off-Switch Game](https://arxiv.org/abs/1611.08219)* by Hadfield-Menell et al. <!-- 2017-06-17 -->
+- 📄 *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
+- 🔗 *[Statistical orthogonality thesis](https://www.minregret.com/2026/06/27/orthogonality.html)* <!-- 2026-06-27 --> • *[AI alignment](https://www.ehazan.com/cos460/spring2027/alignment-comics.pdf)*
+
+---
+
 ### English <!-- 11 -->
 
 **What We Fear & How Fear Is Shaped in Art, Literature & Culture** `FRS 150`
@@ -35,31 +61,6 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Literary & Cultural Theory: Media Theory, Moving Image** `ENG/MOD/CDH 571`
 - 📕 *Dark Matters: On the Surveillance of Blackness* by Simone Browne <!-- 2015 -->
-
----
-
-### Computer Science <!-- 11 -->
-
-**Intro. to Programming Systems** `COS 217`
-- 📕 *The Practice of Programming* by Kernighan & Pike <!-- 9780201615869 -->
-
-**Algorithms & Data Structures** `COS 226`
-- 📕 *[Algorithms](https://algs4.cs.princeton.edu/home/)* by Sedgewick & Wayne
-
-**Intro. to Machine Learning** `COS 324`
-- 📕 *[Mathematics for Machine Learning](https://mml-book.github.io/)* by Deisenroth et al.
-- 🔗 *[Python Numpy](https://cs231n.github.io/python-numpy-tutorial/)* <!-- 2026 --> • *[Relevant mathematical notation & concepts](https://www.ruthfong.com/files/fong20_thesis_appendix_a_math.pdf)* <!-- 2020 --> • *[Singular value decomposition](https://datajobs.com/data-science-repo/SVD-Tutorial-%5BKirk-Baker%5D.pdf)* <!-- 2013 --> • *[Partial derivative & gradient](https://www.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivative-and-gradient-articles/a/introduction-to-partial-derivatives)*
-- 🎞️ *[Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)* <!-- 2021-05-07 --> • *[Partial derivatives & the gradient](https://www.youtube.com/playlist?list=PLPq1CNUwtPYezeR0rgqPlnd_9ScZZgZey)* <!-- 2019-10-13 -->
-
-**Adv. Programming Techniques** `COS 333`
-- 📕 *The Practice of Programming* by Kernighan & Pike
-
-**[AI Safety & Alignment](https://www.ehazan.com/cos460/spring2027/)** `COS 460`
-- 📕 *Human Compatible: AI & the Problem of Control* by Stuart Russell <!-- 2019 -->
-- 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
-- 📄 *[The Off-Switch Game](https://arxiv.org/abs/1611.08219)* by Hadfield-Menell et al. <!-- 2017-06-17 -->
-- 📄 *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
-- 🔗 *[Statistical orthogonality thesis](https://www.minregret.com/2026/06/27/orthogonality.html)* <!-- 2026-06-27 --> • *[AI alignment](https://www.ehazan.com/cos460/spring2027/alignment-comics.pdf)*
 
 ---
 
