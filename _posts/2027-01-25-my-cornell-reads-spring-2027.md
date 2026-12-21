@@ -19,3 +19,11 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📄 *[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)* by Hinton et al. <!-- 2015-03-09 -->
 - 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
 - 🔗 *[Federated Learning: Collaborative Machine Learning without Centralized Training Data](https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/)* by McMahan & Ramage <!-- 2017-04-06 -->
+
+---
+
+### Psychology <!-- 2 -->
+
+**[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
+- 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
+- 📄 *[ChatGPT Is Bull](https://link.springer.com/article/10.1007/s10676-024-09775-5)* by Hicks et al. <!-- 2024-06-08 -->
