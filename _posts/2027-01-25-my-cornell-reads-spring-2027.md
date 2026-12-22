@@ -31,7 +31,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📄 *[Generalization, Similarity & Bayesian Inference](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/generalization-similarityand-bayesian-inference/595CAA321C9C56270C624057021DE77A)* by Tenenbaum & Griffiths <!-- 2001-08 -->
 
 **Cognitive Science: The Consciousness Revolutions** `PSYCH 4320 / BIONB 4330 / COGST 4310`
-- 📄 *[The Experimental Induction of Out-of-Body Experiences](https://www.science.org/doi/10.1126/science.1142175)* by H. H. Ehrsson
+- 📄 *[The Experimental Induction of Out-of-Body Experiences](https://www.science.org/doi/10.1126/science.1142175)* by H. H. Ehrsson <!-- 2007-08-24 -->
 
 ---
 
