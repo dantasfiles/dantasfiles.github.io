@@ -29,3 +29,11 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📄 *[ChatGPT Is Bull](https://link.springer.com/article/10.1007/s10676-024-09775-5)* by Hicks et al. <!-- 2024-06-08 -->
 - 📄 *[How to Grow a Mind: Statistics, Structure & Abstraction](https://cocosci.princeton.edu/publications.php?author=Kemp,%20C.)* by Tenenbaum et al. <!-- 2011-03-11 -->
 - 📄 *[Generalization, Similarity & Bayesian Inference](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/generalization-similarityand-bayesian-inference/595CAA321C9C56270C624057021DE77A)* by Tenenbaum & Griffiths <!-- 2001-08 -->
+
+---
+
+### Computer Science <!-- 1 -->
+
+**[Computer System Organization & Programming](https://www.cs.cornell.edu/courses/cs3410/2027sp/)** `CS 3410`
+- 📕 *Computer Organization & Design: The Hardware Software Interface* by Patterson & Hennessy ([my highlights](https://www.goodreads.com/notes/56852498-computer-organization-and-design-risc-v-edition/185327722-daniel-dantas))
+
