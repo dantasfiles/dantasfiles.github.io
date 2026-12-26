@@ -9,20 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Electrical & Computer Engineering <!-- 7 -->
-
-**[Machine Learning Hardware & Systems](https://abdelfattah-class.github.io/ece5545/)** `ECE 5545 / CS 5775`
-- 📄 *[TinyML: Current Progress, Research Challenges & Future Roadmap](https://ieeexplore.ieee.org/document/9586232)* by Shafique et al. <!-- 2021-12-09 -->
-- 📄 *[Horovod: Fast & Easy Distributed Deep Learning in Tensorflow](https://arxiv.org/abs/1802.05799)* by Sergeev & Del Balso <!-- 2018-02-21 -->
-- 📄 *[Attention Is All You Need](https://arxiv.org/abs/1706.03762)* by Vaswani et al. <!-- 2017-06-12 -->
-- 📄 *[Learning Both Weights & Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626)* by Han et al. <!-- 2015-10-30 -->
-- 📄 *[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)* by Hinton et al. <!-- 2015-03-09 -->
-- 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
-- 🔗 *[Federated Learning: Collaborative Machine Learning without Centralized Training Data](https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/)* by McMahan & Ramage <!-- 2017-04-06 -->
-
----
-
-### Psychology <!-- 7 -->
+### Psychology <!-- 8 -->
 
 **[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
 - 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
@@ -35,6 +22,19 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 **Cognitive Science: The Consciousness Revolutions** `PSYCH 4320 / BIONB 4330 / COGST 4310`
 - 📄 *[The Experimental Induction of Out-of-Body Experiences](https://www.science.org/doi/10.1126/science.1142175)* by H. H. Ehrsson <!-- 2007-08-24 -->
+
+---
+
+### Electrical & Computer Engineering <!-- 7 -->
+
+**[Machine Learning Hardware & Systems](https://abdelfattah-class.github.io/ece5545/)** `ECE 5545 / CS 5775`
+- 📄 *[TinyML: Current Progress, Research Challenges & Future Roadmap](https://ieeexplore.ieee.org/document/9586232)* by Shafique et al. <!-- 2021-12-09 -->
+- 📄 *[Horovod: Fast & Easy Distributed Deep Learning in Tensorflow](https://arxiv.org/abs/1802.05799)* by Sergeev & Del Balso <!-- 2018-02-21 -->
+- 📄 *[Attention Is All You Need](https://arxiv.org/abs/1706.03762)* by Vaswani et al. <!-- 2017-06-12 -->
+- 📄 *[Learning Both Weights & Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626)* by Han et al. <!-- 2015-10-30 -->
+- 📄 *[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)* by Hinton et al. <!-- 2015-03-09 -->
+- 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
+- 🔗 *[Federated Learning: Collaborative Machine Learning without Centralized Training Data](https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/)* by McMahan & Ramage <!-- 2017-04-06 -->
 
 ---
 
