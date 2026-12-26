@@ -17,16 +17,19 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📄 *[Attention Is All You Need](https://arxiv.org/abs/1706.03762)* by Vaswani et al. <!-- 2017-06-12 -->
 - 📄 *[Learning Both Weights & Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626)* by Han et al. <!-- 2015-10-30 -->
 - 📄 *[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)* by Hinton et al. <!-- 2015-03-09 -->
+<details><summary>More...</summary>
 - 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
+</details>
 - 🔗 *[Federated Learning: Collaborative Machine Learning without Centralized Training Data](https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/)* by McMahan & Ramage <!-- 2017-04-06 -->
 
 ---
 
-### Psychology <!-- 6 -->
+### Psychology <!-- 7 -->
 
 **[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
 - 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
 - 📄 *[ChatGPT Is Bull](https://link.springer.com/article/10.1007/s10676-024-09775-5)* by Hicks et al. <!-- 2024-06-08 -->
+- 📄 *[Charles H. Turner, Pioneer in Animal Cognition](https://www.science.org/doi/10.1126/science.abd8754)* by Dona & Chittka <!-- 2020-10-30 -->
 - 📄 *[How to Grow a Mind: Statistics, Structure & Abstraction](https://cocosci.princeton.edu/publications.php?author=Kemp,%20C.)* by Tenenbaum et al. <!-- 2011-03-11 -->
 - 📄 *[Colour Constancy](https://www.cell.com/current-biology/fulltext/S0960-9822(07)01839-8)* by Anya Hurlbert <!-- 2007-11-06 -->
 - 📄 *[Generalization, Similarity & Bayesian Inference](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/generalization-similarityand-bayesian-inference/595CAA321C9C56270C624057021DE77A)* by Tenenbaum & Griffiths <!-- 2001-08 -->
