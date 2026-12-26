@@ -28,7 +28,10 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 **[AI Safety & Alignment](https://www.ehazan.com/cos460/spring2027/)** `COS 460`
 - 📕 *Human Compatible: AI & the Problem of Control* by Stuart Russell <!-- 2019 -->
 - 📕 *Superintelligence: Paths, Dangers, Strategies* by Nick Bostrom <!-- 2014 -->
-- 📄 *[Deep Reinforcement Learning from Human Preferences](https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html)* <!-- by Christiano et al. 2017-12-07 --> • *[The Off-Switch Game](https://arxiv.org/abs/1611.08219)* <!-- by Hadfield-Menell et al.  2017-06-17 --> • *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* <!-- by Dražen Prelec 2004-10-15 --> • *[The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata](https://link.springer.com/article/10.1007/s10676-004-3422-1)* <!-- by Andreas Matthias  2004-09 -->
+- 📄 *[Deep Reinforcement Learning from Human Preferences](https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html)* by Christiano et al. <!-- 2017-12-07 -->
+- 📄 *[The Off-Switch Game](https://arxiv.org/abs/1611.08219)* by Hadfield-Menell et al. <!-- 2017-06-17 -->
+- 📄 *[A Bayesian Truth Serum for Subjective Data](https://www.science.org/doi/10.1126/science.1102081)* by Dražen Prelec <!-- 2004-10-15 -->
+- 📄 *[The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata](https://link.springer.com/article/10.1007/s10676-004-3422-1)* by Andreas Matthias <!-- 2004-09 -->
 - 🔗 *[Statistical orthogonality thesis](https://www.minregret.com/2026/06/27/orthogonality.html)* <!-- 2026-06-27 --> • *[AI alignment](https://www.ehazan.com/cos460/spring2027/alignment-comics.pdf)*
 
 ---
