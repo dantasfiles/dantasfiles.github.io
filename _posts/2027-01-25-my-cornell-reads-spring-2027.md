@@ -17,11 +17,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📄 *[Attention Is All You Need](https://arxiv.org/abs/1706.03762)* by Vaswani et al. <!-- 2017-06-12 -->
 - 📄 *[Learning Both Weights & Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626)* by Han et al. <!-- 2015-10-30 -->
 - 📄 *[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)* by Hinton et al. <!-- 2015-03-09 -->
-- <details><summary>More...</summary>
-
-    - 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
-
-    </details>
+- 📄 *[How to Read a Paper](https://dl.acm.org/doi/10.1145/1273445.1273458)* by S. Keshav <!-- 2007-07-20 -->
 - 🔗 *[Federated Learning: Collaborative Machine Learning without Centralized Training Data](https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/)* by McMahan & Ramage <!-- 2017-04-06 -->
 
 ---
