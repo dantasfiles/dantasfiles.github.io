@@ -9,7 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Psychology <!-- 12 -->
+### 🧠 Psychology <!-- 12 -->
 
 **[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
 - 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
@@ -30,7 +30,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Electrical & Computer Engineering <!-- 7 -->
+### ⚡ Electrical & Computer Engineering <!-- 7 -->
 
 **[Machine Learning Hardware & Systems](https://abdelfattah-class.github.io/ece5545/)** `ECE 5545 / CS 5775`
 - 📄 *[TinyML: Current Progress, Research Challenges & Future Roadmap](https://ieeexplore.ieee.org/document/9586232)* by Shafique et al. <!-- 2021-12-09 -->
@@ -43,7 +43,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Computer Science <!-- 1 -->
+### 💻 Computer Science <!-- 1 -->
 
 **[Computer System Organization & Programming](https://www.cs.cornell.edu/courses/cs3410/2027sp/)** `CS 3410`
 - 📕 *Computer Organization & Design: The Hardware Software Interface* by Patterson & Hennessy ([my highlights](https://www.goodreads.com/notes/56852498-computer-organization-and-design-risc-v-edition/185327722-daniel-dantas))
