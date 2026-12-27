@@ -21,6 +21,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - ✉️ *[The Behavior of a Snake](https://www.science.org/doi/10.1126/science.30.773.563)* by C.H. Turner <!-- 1909-10-22 -->
 
 **Cognitive Science: The Consciousness Revolutions** `PSYCH 4320 / BIONB 4330 / COGST 4310`
+- 📄 *[The Conflicts that Killed COP26](https://www.bmj.com/content/375/bmj.n2798.long)* by Julian Sheather <!-- 2021-11-15 -->
 - 📄 *[Prospection: Experiencing the Future](https://www.science.org/doi/10.1126/science.1144161)* by Gilbert & Wilson <!-- 2007-09-07 -->
 - 📄 *[The Experimental Induction of Out-of-Body Experiences](https://www.science.org/doi/10.1126/science.1142175)* by H.H. Ehrsson <!-- 2007-08-24 -->
 
