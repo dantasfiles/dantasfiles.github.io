@@ -9,7 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Psychology <!-- 10 -->
+### Psychology <!-- 11 -->
 
 **[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
 - 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
@@ -17,6 +17,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📄 *[Charles H. Turner, Pioneer in Animal Cognition](https://www.science.org/doi/10.1126/science.abd8754)* by Dona & Chittka <!-- 2020-10-30 -->
 - 📄 *[How to Grow a Mind: Statistics, Structure & Abstraction](https://cocosci.princeton.edu/publications.php?author=Kemp,%20C.)* by Tenenbaum et al. <!-- 2011-03-11 -->
 - 📄 *[Colour Constancy](https://www.cell.com/current-biology/fulltext/S0960-9822(07)01839-8)* by Anya Hurlbert <!-- 2007-11-06 -->
+- 📄 *[Bayesian Networks](https://ftp.cs.ucla.edu/pub/stat_ser/r216-reprint.pdf)* by Pearl & Russell <!-- 2003 -->
 - 📄 *[Generalization, Similarity & Bayesian Inference](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/generalization-similarityand-bayesian-inference/595CAA321C9C56270C624057021DE77A)* by Tenenbaum & Griffiths <!-- 2001-08 -->
 - ✉️ *[The Behavior of a Snake](https://www.science.org/doi/10.1126/science.30.773.563)* by C.H. Turner <!-- 1909-10-22 -->
 
