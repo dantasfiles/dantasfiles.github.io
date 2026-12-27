@@ -9,7 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Psychology <!-- 8 -->
+### Psychology <!-- 9 -->
 
 **[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
 - 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
@@ -21,7 +21,9 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - ✉️ *[The Behavior of a Snake](https://www.science.org/doi/10.1126/science.30.773.563)* by C.H. Turner <!-- 1909-10-22 -->
 
 **Cognitive Science: The Consciousness Revolutions** `PSYCH 4320 / BIONB 4330 / COGST 4310`
+- 📄 *[Prospection: Experiencing the Future](https://www.science.org/doi/10.1126/science.1144161)* by Gilbert & Wilson <!-- 2007-09-07 -->
 - 📄 *[The Experimental Induction of Out-of-Body Experiences](https://www.science.org/doi/10.1126/science.1142175)* by H.H. Ehrsson <!-- 2007-08-24 -->
+
 
 ---
 
