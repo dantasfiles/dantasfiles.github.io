@@ -9,7 +9,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### Psychology <!-- 9 -->
+### Psychology <!-- 10 -->
 
 **[Computational Psychology](https://shimon-edelman.github.io/Psych-3140/Psych-3140-computational-psychology-syllabus-Spring-2027.pdf)** `PSYCH/INFO/COGST 3140`
 - 📕 *Gödel, Escher, Bach: An Eternal Golden Braid* by Douglas Hofstadter
