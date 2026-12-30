@@ -36,7 +36,7 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 
 ---
 
-### English <!-- 11 -->
+### English <!-- 12 -->
 
 **What We Fear & How Fear Is Shaped in Art, Literature & Culture** `FRS 150`
 - 📕 *Station Eleven* by Emily St. John Mandel 
@@ -45,7 +45,8 @@ I use this page to track [books and papers I've read](https://www.goodreads.com/
 - 📕 *Klara & the Sun* by Kazuo Ishiguro <!-- 2021 -->
 - 📕 *On Such a Full Sea* by Chang-rae Lee ([my highlights](https://www.goodreads.com/notes/20403979-on-such-a-full-sea/185327722-daniel-dantas)) <!-- 2014 -->
 
-**Children's Literature** `ENG 304`
+**Children's Literature** `ENG 304 / CDH 304`
+- 📕 *The 2nd Life of Snap* by Erin Entrada Kelly ([my highlights](https://www.goodreads.com/notes/240188706-the-second-life-of-snap/185327722-daniel-dantas)) <!-- 2026-05-12 -->
 - 📕 *Feed* by M.T. Anderson ([my highlights](https://www.goodreads.com/notes/8757346-feed/185327722-daniel-dantas)) <!-- 2002 -->
 - 📕 *A Child's Garden of Verses* by Robert Louis Stevenson <!-- 1885 -->
 - 📕 *Alice's Adventures in Wonderland* & *Through the Looking-Glass* by Lewis Carroll ([my highlights](https://www.goodreads.com/notes/24610642-alice-s-adventures-in-wonderland-and-through-the-looking-glass/185327722-daniel-dantas)) <!-- 1871 -->
